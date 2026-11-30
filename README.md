@@ -7,7 +7,6 @@
 
 <p align="center">
   <a href="mailto:savoiag1@gmail.com"><img src="https://img.shields.io/badge/Email-savoiag1%40gmail.com-D14836?logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://x.com/Peppe_Savoia"><img src="https://img.shields.io/badge/X-@Peppe__Savoia-000000?logo=x&logoColor=white" alt="X"></a>
   <img src="https://img.shields.io/badge/Location-Italy-009246" alt="Italy">
 </p>
 
