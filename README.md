@@ -44,6 +44,7 @@
 
 | Project | What it shows | Stack |
 |---|---|---|
+| 🧠 **[neural-net-from-scratch](https://github.com/GiuseppeSavoia/neural-net-from-scratch)** | Neural network written from scratch in NumPy, with every forward and backward pass by hand and a numerical gradient check per layer: **99.59% on MNIST**, test set used once. Extended to option pricing, where the Greeks (delta, gamma, vega) are exact derivatives of the network via reverse and forward mode, the idea behind AAD. | Python · NumPy · pytest |
 | 🔎 **[sec-filings-search](https://github.com/GiuseppeSavoia/sec-filings-search)** | Full-text search over S&P 500 10-K filings with the exact passage and a link to sec.gov, plus year-over-year Risk Factors diffs. BM25 written from scratch (no LLMs), evaluated on 28 hand-labelled queries against a TF-IDF baseline. | Python · NumPy · SciPy · FastAPI |
 | ✨ **[learnai](https://github.com/GiuseppeSavoia/learnai)** | Adaptive coach for chess (Stockfish, Lichess puzzles, Glicko-2 ratings) and CFA® / GMAT™ prep. Product thinking, a rating engine and a native macOS app. | FastAPI · React 19 · TypeScript |
 | 🏎️ **[muretto-box](https://github.com/GiuseppeSavoia/muretto-box)** | F1 race-engineer pit wall: live gaps, tyre degradation, pit-stop rejoin prediction. Real-time data modelling with zero dependencies. | Node.js · vanilla JS |
