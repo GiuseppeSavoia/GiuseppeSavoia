@@ -50,6 +50,18 @@
 | 🏎️ **[muretto-box](https://github.com/GiuseppeSavoia/muretto-box)** | F1 race-engineer pit wall: live gaps, tyre degradation, pit-stop rejoin prediction. Real-time data modelling with zero dependencies. | Node.js · vanilla JS |
 | 📡 **[f1-telemetry-live](https://github.com/GiuseppeSavoia/f1-telemetry-live)** | Records the official live-timing feed and charts every lap of every driver during a Grand Prix. A streaming ingestion service. | Python · FastF1 · FastAPI · Plotly |
 
+### Low RAM macOS apps
+
+Small native utilities for a 16 GB Mac: Swift + AppKit, zero dependencies, one source file each. Every README reports the memory I actually measured.
+
+| App | What it does | RAM |
+|---|---|---|
+| 📋 **[low-ram-clip](https://github.com/GiuseppeSavoia/low-ram-clip)** | Clipboard history for text and images, ⌘⇧V at the cursor. Images live on disk, not in memory. | ~20 MB |
+| 📊 **[low-ram-monitor](https://github.com/GiuseppeSavoia/low-ram-monitor)** | Memory usage in the menu bar, heaviest processes, one-click quit and a swap alert. | ~10 MB |
+| ✏️ **[low-ram-note](https://github.com/GiuseppeSavoia/low-ram-note)** | ⌥Space from anywhere, type, Enter: the line is appended to a Markdown inbox. | ~10 MB |
+| ☕ **[low-ram-awake](https://github.com/GiuseppeSavoia/low-ram-awake)** | Keeps the Mac awake for a set time with a native power assertion, no helper process. | ~9 MB |
+| 𝕏 **[low-ram-x](https://github.com/GiuseppeSavoia/low-ram-x)** | x.com in a single WKWebView: no autoplay, trackers blocked, page unloaded when hidden. | ~200–400 MB |
+
 ### Tech
 
 **Languages**&nbsp; ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-003B57?logo=sqlite&logoColor=white)<br>
